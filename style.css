@@ -1,0 +1,17 @@
+#hero{
+    /* background-image:radial-gradient(rgba(43, 38, 38, 0.072)) url(school-template-hero-img-bg.jpg); */
+    background: radial-gradient(rgba(50, 46, 46, 0.275),rgba(32, 35, 32, 0.374),rgba(38, 38, 42, 0.472)),url(school-template-hero-img-bg.jpg);
+     background-size: 100% 100%;
+     /* opacity: 0.8; */
+}
+/* #links{
+    margin-left: 15%;
+} */
+
+#video img{
+    width: 100%;
+}
+#activities img{
+    height: 100%;
+    width: 80%;
+}

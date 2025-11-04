@@ -1,0 +1,20 @@
+#header{ 
+     background: radial-gradient(rgba(50, 46, 46, 0.275),rgba(32, 35, 32, 0.374),rgba(38, 38, 42, 0.472)),url(activity_header.jpg.jpg);
+     background-size: 100% 100%;
+     height: 400px;
+      display: flex;
+     flex-wrap: wrap;
+     justify-content: center;
+     align-items: center;
+}
+
+
+/* @media only screen and (min-width:768px) {
+    #content{
+    height: 300px;
+    display: flex;
+     flex-wrap: wrap;
+     justify-content: center;
+     align-items: center;
+}
+} */
